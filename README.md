@@ -1,1 +1,1 @@
-# sql-intership-elevate-labs-task2
+# eCommerce Database Creation
